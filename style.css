@@ -1,0 +1,599 @@
+* {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        text-decoration: none;
+        box-sizing: border-box;
+        font-family: sans-serif;
+      }
+
+      header {
+        /* background-color: #f5f5f5; */
+        /* height: 80px; */
+        width: 100vw;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 5%;
+      }
+
+      .logo {
+        /* height: 60px; */
+        width: 200PX;
+      }
+
+      nav ul {
+        display: flex;
+        gap: 4vw;
+        font-size: 1rem;
+        padding: 3rem;
+      }
+
+      nav a {
+        color: black;
+        font-weight: 500;
+        transition: color 0.3s ease;
+      }
+
+      nav a:hover {
+        color: #0505ff;
+      }
+
+      .fa-bars {
+        display: none;
+        font-size: 1.5rem;
+        color: #0b0b66;
+        cursor: pointer;
+      }
+
+      .main {
+        background-image: url("https://tentcomm.com/wp-content/uploads/2024/10/1300x650-x1.5.png");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        height: 100vh;
+        width: 100%;
+        display: flex;
+        align-items: center;
+      }
+
+      .sub_div {
+        padding-left: 20%;
+        width: 100%;
+        margin-bottom: 10rem;
+
+      }
+
+      .sub_div h2 {
+        color: #0b0b66;
+        font-size: 4rem;
+        font-weight: 400;
+        margin-bottom: 1rem;
+      }
+
+      .sub_div h1 {
+        color: #0b0b66;
+        font-size: 7rem;
+        font-weight: 700;
+        line-height: 1.1;
+      }
+
+      .button-div {
+        display: flex;
+        gap: 1.5rem;
+        margin-top: 2rem;
+      }
+
+      .custom-one,
+      .custom-two {
+        height: 50px;
+        width: 180px;
+        border-radius: 25px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease-in-out;
+      }
+
+      .custom-one {
+        background-color: #0b0b66;
+        color: white;
+        border: none;
+      }
+
+      .custom-one:hover {
+        background-color: white;
+        color: #0b0b66;
+        border: 2px solid #0b0b66;
+        transform: scale(1.05);
+      }
+
+      .custom-two {
+        background-color: transparent;
+        color: #0b0b66;
+        border: 2px solid #0b0b66;
+      }
+
+      .custom-two:hover {
+        background-color: #0b0b66;
+        color: white;
+        transform: scale(1.05);
+      }
+
+      section {
+        text-align: center;
+        padding: 5rem 2rem;
+      }
+
+      section p {
+        font-size: 1rem;
+        color: #333;
+        margin-bottom: 2rem;
+      }
+
+      .sub-section {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 3rem;
+      }
+
+      .sub-section img {
+        height: 150px;
+        width: auto;
+        /* filter: grayscale(100%); */
+        transition: filter 0.3s ease;
+      }
+
+      .sub-section img:hover {
+        filter: grayscale(1%);
+      }
+
+      .second-section {
+        display: flex;
+        justify-content: center;
+        gap: 3rem;
+        padding: 3rem 5%;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .random-div {
+        flex: 1;
+        text-align: left;
+      }
+
+      .random-div p {
+        font-size: 1rem;
+        color: #333;
+        margin-top: 2rem;
+      }
+
+      .random-div h1 {
+        font-size: 3rem;
+        color: #0b0b66;
+      }
+
+      .random-div h1:nth-child(2) {
+        color: #0b0b66;
+      }
+
+      .custom-three {
+        background-color: #0b0b66;
+        color: white;
+        border: none;
+        height: 50px;
+        width: 180px;
+        border-radius: 5px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease-in-out;
+      }
+
+      .custom-three:hover {
+        background-color: #4a4aff;
+        transform: scale(1.05);
+      }
+
+      .random-img {
+        height: 500px;
+        width: auto;
+        max-width: 500px;
+        border-radius: 10px;
+        transition: transform 0.3s ease;
+      }
+
+      .random-img:hover {
+        transform: scale(0.98);
+      }
+
+      .need-div {
+        background-color: #e6f0fa;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 3rem 5%;
+        gap: 2rem;
+      }
+
+      .micro-one h1 {
+        color: #0b0b66;
+        font-size: 2.5rem;
+      }
+
+      .micro-one p {
+        font-size: 1rem;
+        color: #333;
+        margin-top: 1rem;
+      }
+
+      .custom-four {
+        background-color: #0b0b66;
+        color: white;
+        border: none;
+        height: 50px;
+        width: 200px;
+        border-radius: 5px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease-in-out;
+      }
+
+      .custom-four:hover {
+        background-color: #4a4aff;
+        transform: scale(1.05);
+      }
+
+      .team {
+        padding: 3rem 1rem;
+        text-align: center;
+      }
+
+      .team h2 {
+        color: #0b0b66;
+        font-size: 2.5rem;
+        margin-bottom: 2rem;
+      }
+
+      .team-people {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 2rem;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .team-people > div {
+        text-align: center;
+        max-width: 250px;
+      }
+
+      .person-img {
+        height: 250px;
+        width: 250px;
+        object-fit: cover;
+        border-radius: 50%;
+        margin-bottom: 1rem;
+      }
+
+      .team-people p {
+        font-size: 1.1rem;
+        color: #333;
+      }
+
+      .team-people h4 {
+        font-size: 1rem;
+        color: #0b0b66;
+        margin: 0.5rem 0;
+      }
+
+      .team-button {
+        background-color: #0b0b66;
+        color: white;
+        border: none;
+        height: 50px;
+        width: 200px;
+        border-radius: 5px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        margin-top: 2rem;
+        transition: all 0.3s ease-in-out;
+      }
+
+      .team-button:hover {
+        background-color: #4a4aff;
+        transform: scale(1.05);
+      }
+
+      .another-div {
+        display: flex;
+        justify-content: center;
+        gap: 3rem;
+        padding: 3rem 5%;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .written-div {
+        flex: 1;
+        text-align: left;
+      }
+
+      .written-div h1 {
+        font-size: 3rem;
+        color: #333;
+      }
+
+      .written-div h1:nth-child(2),
+      .written-div h1:nth-child(4) {
+        color: #0b0b66;
+      }
+
+      .written-div p {
+        font-size: 15px;
+        color: #333;
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+      }
+
+      .working-img {
+        height: 400px;
+        width: auto;
+        max-width: 500px;
+        border-radius: 10px;
+      }
+
+      .client-review {
+        background-color: #f5f5f5;
+        padding: 1rem 2rem;
+        text-align: center;
+        width: 100%;
+        height: 30vh;
+      }
+     .p2p {
+      margin-bottom: 1rem;
+      font-size: 13px;
+     }
+      .client-comment {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 2rem;
+        max-width: 800px;
+        margin: 2rem 30rem;
+      }
+
+      .logo-picture {
+        height: 80px;
+        width: auto;
+      }
+      .client-details {
+        font-style: italic;
+        font-size: 20px;
+        line-height: 2rem;
+      }
+      .client h3 {
+        font-style: italic;
+        font-size: 20px;
+        margin-right: 30vh;
+      }
+      .client p {
+        font-style: italic;
+        color: #A6A6A6;
+        font-size: 13px;
+        margin-left: 2rem;
+      }
+      .client button {
+        margin-top: 1rem;
+        padding: 5px 5px 5px;
+        color: #333;
+        font-size: 1rem;
+        background-color: #f5f5f5;
+        border: none;
+      }
+      .client button:hover {
+        transform: scale(1.05);
+        color: #0505ff;
+      }
+
+
+      .other-div {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 3rem;
+        padding: 3rem 5%;
+        width: 100%;
+        max-width: 150vh;
+        margin: 3rem 5rem;
+        margin-left: 17rem;
+        
+      }
+
+      .reason-div h1 {
+        font-size: 3rem;
+        color: #333;
+      }
+
+      .reason-div h1:nth-child(2),
+      .reason-div h1:nth-child(4) {
+        color: #0b0b66;
+      }
+
+      .reason-div p {
+        font-size: 1rem;
+        color: #333;
+        margin-top: 1rem;
+      }
+
+      .meeting-img {
+        height: 400px;
+        width: auto;
+        max-width: 500px;
+        border-radius: 10px;
+      }
+
+      .last-div {
+        display: flex;
+        justify-content: center;
+        gap: 3rem;
+        padding: 5rem 5%;
+        background-color: #0b0b66;
+        color: white;
+      }
+
+      .logo-div {
+        flex: 1;
+      }
+
+      .last-img {
+        height: 100px;
+        width: auto;
+      }
+
+      .contact-div {
+        flex: 2;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+      }
+
+      .communication-div {
+        display: flex;
+        gap: 2rem;
+      }
+
+      .communication-div h1 {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+      }
+
+      .communication-div p {
+        font-size: 1rem;
+        color: #ccc;
+      }
+
+      .communication-div a {
+        color: white;
+        font-size: 1.1rem;
+      }
+
+      .last-button {
+        background-color: white;
+        color: #0b0b66;
+        border: none;
+        height: 50px;
+        width: 180px;
+        border-radius: 5px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease-in-out;
+      }
+
+      .last-button:hover {
+        background-color: #4a4aff;
+        color: white;
+      }
+
+      .social-div i {
+        background-color: white;
+        color: #0b0b66;
+        height: 40px;
+        width: 40px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        margin-right: 0.5rem;
+        transition: all 0.3s ease-in-out;
+      }
+
+      .social-div i:hover {
+        background-color: #4a4aff;
+        color: white;
+      }
+
+      .line-div {
+        background-color: white;
+        height: 1px;
+        width: 100%;
+      }
+
+      .location-div {
+        display: flex;
+        gap: 2rem;
+      }
+
+      .location-div p {
+        font-size: 1rem;
+        color: #ccc;
+      }
+
+      .location-div p:first-child {
+        color: #ccc;
+        font-weight: 600;
+      }
+
+      @media (max-width: 768px) {
+        header {
+          padding: 0 3%;
+        }
+
+        .fa-bars {
+          display: block;
+        }
+
+        nav {
+          display: none;
+        }
+
+        .sub_div {
+          padding-left: 5%;
+        }
+
+        .sub_div h1 {
+          font-size: 3rem;
+        }
+
+        .sub_div h2 {
+          font-size: 1.5rem;
+        }
+
+        .second-section,
+        .another-div,
+        .other-div,
+        .colorful-div,
+        .last-div {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .random-img,
+        .working-img,
+        .meeting-img {
+          max-width: 100%;
+          height: auto;
+        }
+
+        .random-div,
+        .written-div,
+        .reason-div {
+          margin-left: 0;
+          text-align: center;
+        }
+
+        .communication-div,
+        .location-div {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .logo-div {
+          padding-bottom: 0;
+        }
+      }
